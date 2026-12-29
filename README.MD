@@ -4,10 +4,6 @@
 
 A containerized ML API that predicts Iris flower species.
 
-## Live Demo
-
-**API Endpoint:** https://YOUR_RENDER_URL.onrender.com
-
 ## Tech Stack
 
 - Python
@@ -19,8 +15,8 @@ A containerized ML API that predicts Iris flower species.
 ## Run Locally
 
 ```bash
-docker pull YOUR_DOCKERHUB_USERNAME/iris-classifier:latest
-docker run -p 8000:8000 YOUR_DOCKERHUB_USERNAME/iris-classifier:latest
+docker build -t iris-classifier .
+docker run -p 8000:8000 iris-classifier
 ```
 
 Then open http://localhost:8000
